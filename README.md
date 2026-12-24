@@ -38,6 +38,8 @@ Founder of **[LigaHosting]**, a game server and infrastructure provider from Rom
 ### 🌍 Open source
 
 * [pelican-eggs/yolks#388]: SA-MP / open.mp image fix (libmysqlclient + libatomic).
+* [skygfx-fixed]: SkyGfx (GTA San Andreas) fork with fixes for open issues, published with aap's permission.
+* [gta4-romana]: full Romanian translation for GTA IV: Complete Edition (subtitles + menus).
 
 ---
 
@@ -55,3 +57,5 @@ Founder of **[LigaHosting]**, a game server and infrastructure provider from Rom
 [AMXX compiler]: https://amxx.ligahosting.ro
 [Discord]: https://discord.gg/liga
 [pelican-eggs/yolks#388]: https://github.com/pelican-eggs/yolks/pull/388
+[skygfx-fixed]: https://github.com/sykozaur/skygfx-fixed
+[gta4-romana]: https://github.com/sykozaur/gta4-romana
