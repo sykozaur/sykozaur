@@ -39,6 +39,10 @@ Founder of **[LigaHosting]**, a game server and infrastructure provider from Rom
 * 🎯 **Counter-Strike 1.6 server management panel**: [cs.ligahosting.ro]. Accounts, admins, bans, shop and stats, linked to the game server.
 * ⚔️ **MIX 5v5 platform**: [mix.ligahosting.ro]. Matches, points and ranking, linked to the MIX plugin.
 * 🛠️ **Liga Projects**: [dev.ligahosting.ro]. Custom development: websites, Discord bots and game server plugins.
+* ⚙️ **AMX Mod X online compiler**: [amxx.ligahosting.ro]. Compile AMXX plugins from the browser, on an isolated server.
+* 🔍 **SourceMod & AMX Mod X decompiler**: [lysis.ligahosting.ro]. Web front end for Lysis: upload a compiled plugin, get readable code back.
+* 💈 **Online booking platform (Laravel)**: [rt.ligahosting.ro]. Appointments for barbershops and salons. In testing.
+* 📦 **Case opening site for a CS 1.6 server**: [csgo.cspower.ro]. Built for a client: inventory, upgrader, case battles and marketplace, linked to the game server.
 
 ---
 
@@ -69,3 +73,7 @@ Founder of **[LigaHosting]**, a game server and infrastructure provider from Rom
 [cs.ligahosting.ro]: https://cs.ligahosting.ro
 [mix.ligahosting.ro]: https://mix.ligahosting.ro
 [dev.ligahosting.ro]: https://dev.ligahosting.ro
+[amxx.ligahosting.ro]: https://amxx.ligahosting.ro
+[lysis.ligahosting.ro]: https://lysis.ligahosting.ro
+[rt.ligahosting.ro]: https://rt.ligahosting.ro
+[csgo.cspower.ro]: https://csgo.cspower.ro
