@@ -33,6 +33,13 @@ Founder of **[LigaHosting]**, a game server and infrastructure provider from Rom
 * Write and fix game server plugins for our clients (AMX Mod X, Pawn, CounterStrikeSharp).
 * Help server owners get their communities online.
 
+### 🚀 Projects
+
+* 🧾 **Billing platform (Laravel)**: [ligahosting.ro]. Shop, orders, invoices, online payments and automatic server setup after payment.
+* 🎯 **Counter-Strike 1.6 server management panel**: [cs.ligahosting.ro]. Accounts, admins, bans, shop and stats, linked to the game server.
+* ⚔️ **MIX 5v5 platform**: [mix.ligahosting.ro]. Matches, points and ranking, linked to the MIX plugin.
+* 🛠️ **Liga Projects**: [dev.ligahosting.ro]. Custom development: websites, Discord bots and game server plugins.
+
 ---
 
 ### 🌍 Open source
@@ -59,3 +66,6 @@ Founder of **[LigaHosting]**, a game server and infrastructure provider from Rom
 [pelican-eggs/yolks#388]: https://github.com/pelican-eggs/yolks/pull/388
 [skygfx-fixed]: https://github.com/sykozaur/skygfx-fixed
 [gta4-romana]: https://github.com/sykozaur/gta4-romana
+[cs.ligahosting.ro]: https://cs.ligahosting.ro
+[mix.ligahosting.ro]: https://mix.ligahosting.ro
+[dev.ligahosting.ro]: https://dev.ligahosting.ro
